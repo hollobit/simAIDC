@@ -2,6 +2,9 @@ simAIDC · Third-party notices
 Map data © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright
 Regional data adapted from https://github.com/hollobit/grid-siting-lab
 Natural Earth · OurAirports https://ourairports.com/data/
+City boundaries: SGIS (KOGL Type 1), processed by vuski/admdongkor ver20260701, https://github.com/vuski/admdongkor (CC BY 4.0 https://creativecommons.org/licenses/by/4.0/). Merged and simplified by 3D PAX, projected and rendered by simAIDC.
+Terrain: AWS Terrain Tiles (Mapzen/Tilezen), https://github.com/tilezen/joerd/blob/master/docs/attribution.md. SRTM data courtesy of the U.S. Geological Survey. Resampled via 3D PAX.
+KOSIS via https://koreafacts.org/ · 2025 resident population, households and senior share · 2024 establishments and workers
 Three.js
 The MIT License
 
